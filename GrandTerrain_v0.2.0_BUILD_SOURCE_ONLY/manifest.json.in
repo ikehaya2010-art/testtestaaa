@@ -1,0 +1,8 @@
+{
+  "name": "grand_terrain",
+  "entry": "grand_terrain.dll",
+  "version": "0.2.0",
+  "type": "native",
+  "platform": "client",
+  "description": "Original procedural terrain prototype for LeviLamina 26.20.x client (Bedrock 1.26.20.4)"
+}
